@@ -1,0 +1,39 @@
+\documentclass[modern]{aastex631}
+\usepackage{amsmath}
+
+\begin{document}
+
+\title{Empirical Null-Sky Audited Multi-Mission X-Ray Flux Swings (Swift 2SXPS $\times$ SRG/eROSITA eRASS1 $\times$ 5XMM $\times$ Chandra)}
+
+\author{Sean Kenneth Doherty}
+\affiliation{Independent Researcher, Austin, TX, USA}
+\email{SeanDohertyPhotos@gmail.com}
+
+\begin{abstract}
+We present a strictly audited archival sample of 22 extreme extragalactic ($|b| \ge 20^\circ$) X-ray flux-swing candidates exhibiting $35\times$--$8594\times$ multi-epoch variability across Swift-XRT 2SXPS (2005--2018), SRG/eROSITA eRASS1 (2020), XMM-Newton (5XMM/XMMSL3), and NASA Chandra CSC~2.1. Every cross-match hypothesis is gated by an empirical coordinate-shuffle null-sky false-alarm test (0 null matches across 68--190 trials; Poisson 95\% upper limits 1.6\%--4.4\%) and audited against live SIMBAD (10\arcsec\ cone). We separate 15 completely SIMBAD-uncatalogued extreme swings from 7 sources coincident with known inactive or low-activity galaxies ($z=0.008$--$0.041$, including 2MASX~J01110461$-$4558435 and LEDA~860614), providing prioritized targets for optical spectroscopic follow-up of changing-look AGN and tidal disruption events.
+\end{abstract}
+
+\keywords{X-ray transient sources (1852) --- Active galactic nuclei (16) --- Tidal disruption (1696) --- Catalogs (205)}
+
+\section{Introduction}
+Large-amplitude ($>30\times$) X-ray variability over multi-year baselines traces extreme accretion-state transitions in active galactic nuclei (changing-look AGN), tidal disruption events (TDEs), and ultraluminous X-ray sources (ULXs). Systematic cross-matching of public X-ray archives requires strict Galactic-latitude filtering and empirical false-alarm control to avoid chance alignments with foreground stars or crowded Local Group fields.
+
+\section{Selection, Honesty Audit, and SIMBAD Verification}
+Using the AstroOS multi-archive pipeline, we cross-matched Swift~2SXPS (0.3--10\,keV), SRG/eROSITA eRASS1 (0.2--2.3\,keV), XMM-Newton (5XMM / XMMSL3), and Chandra CSC~2.1. Candidates were required to satisfy: (i) extragalactic latitude $|b| \ge 20^\circ$ and zero overlap with Local Group dwarf halos; (ii) flux-ratio swing $\ge 35\times$ after CGS unit verification; and (iii) empirical coordinate-shuffle null-sky false-alarm rate $\mathrm{FAR} \le 5\%$ (specifically 0/106 for Swift$\times$eRASS1, 95\% Poisson upper limit 2.8\%; 0/190 for XMMSL3$\times$Chandra, 95\% UL 1.6\%; 0/68 for 5XMM$\times$Chandra, 95\% UL 4.4\%).
+
+Each survivor was independently queried against live SIMBAD TAP within 10\arcsec. No candidate is claimed as spectroscopically confirmed; all entries are archival X-ray variability candidates requiring optical/X-ray follow-up.
+
+\section{Gold Sample Highlights}
+Our live SIMBAD audit identifies 15 completely uncatalogued 10\arcsec-clean high-amplitude swings (including 7 Swift$\times$eRASS1 swings of $35.5\times$--$107.4\times$ and 7 XMM-slew/Swift flares) alongside 7 galaxy-hosted candidates such as \texttt{AGN0045} (1.2\arcsec\ from cluster galaxy 2MASX~J01110461$-$4558435, $z=0.0262$) and \texttt{AGN0051} (2.0\arcsec\ from LEDA~860614, $49.0\times$ swing). Figure~\ref{fig:xray} summarizes flux vs.\ variability amplitude across the sample.
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig2_xray_swings_and_nullfar.png}
+\caption{Multi-epoch X-ray flux swing factor vs.\ peak flux for the 22 null-sky-audited candidates, separated by live SIMBAD 10\arcsec\ host status.}
+\label{fig:xray}
+\end{figure}
+
+\section{Data Availability}
+The full SIMBAD-audited table (\texttt{xray\_swings\_gold\_verified.csv}) with coordinates, CGS fluxes, null-sky FAR upper limits, and exact 10\arcsec\ SIMBAD cross-matches is publicly available at \url{https://github.com/seankd3/astro-discoveries}.
+
+\end{document}

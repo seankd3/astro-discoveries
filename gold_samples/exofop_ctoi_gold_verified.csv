@@ -1,0 +1,5 @@
+tic_id,catalog_id,ra_deg,dec_deg,period_d,epoch_bjd,duration_hr,depth_ppm,snr,n_transits,tmag,teff_k,rstar_rsun,dist_pc,rp_re,upload_ready,vetting,notes
+38762657,EXO0038,67.352260,-61.218752,4.833500,,,2200,59.2,4,,,,,,NEEDS_T0_REFIT,Live ExoFOP TOI/CTOI + Prsa+22 TESS-EB + CfA VSX clean,Needs TESS SPOC t0/duration refit before ExoFOP upload; host is a SIMBAD double star (CD-61   884): check dilution; epoch not recorded: refit before upload
+142018274,EXO0016,96.865355,-75.231161,0.323300,,,14600,53.4,64,13.629,5844.0,0.992,,13.07,NEEDS_T0_REFIT,Live ExoFOP TOI/CTOI + Prsa+22 TESS-EB + CfA VSX clean,Needs TESS SPOC t0/duration refit before ExoFOP upload; epoch not recorded: refit before upload
+141941710,EXO0010,95.036003,-75.762517,6.824600,,,3000,33.0,4,11.423,4813.0,0.798,,4.77,NEEDS_T0_REFIT,Live ExoFOP TOI/CTOI + Prsa+22 TESS-EB + CfA VSX clean,Needs TESS SPOC t0/duration refit before ExoFOP upload; epoch not recorded: refit before upload
+229591302,EXO0003,272.105421,+77.501666,6.836305,2460371.05873,1.73,26615,15.9,4,14.43,4375.0,0.873,,15.54,YES,Live ExoFOP TOI/CTOI + Prsa+22 TESS-EB + CfA VSX clean,

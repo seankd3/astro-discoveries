@@ -1,0 +1,45 @@
+\documentclass[modern]{aastex631}
+\usepackage{amsmath}
+
+\begin{document}
+
+\title{Archival Discovery and Gaia DR3 Native-Pixel Astrometry of 124 Minor Planets in NOIRLab DECam (W84) and CFHT MegaPrime (T14/568) Exposures}
+
+\author{Sean Kenneth Doherty}
+\affiliation{Independent Researcher, Austin, TX, USA}
+\email{SeanDohertyPhotos@gmail.com}
+
+\begin{abstract}
+We report the archival discovery, Gaia DR3 native-pixel astrometric reduction, and official IAU Minor Planet Center (MPC) ADES~2022 submission of 124 previously unreported minor planets (1,417 observations across 19 zero-fault batches) recovered from public NOIRLab DECam (\texttt{W84}; $n=83$) and CADC CFHT MegaPrime (\texttt{T14}/\texttt{568}; $n=41$) exposures. Every detection is tied per-CCD to Gaia DR3 using 30\% held-out validation stars, fitted with a topocentric JPL~DE440s fourth-order Runge--Kutta propagator, and vetted fail-closed against live MPC MPChecker and CND with verified positive controls. Across all 117 multi-night DE440s-fitted arcs ($\ge 3$ nights), the combined median radial astrometric residual is 0.112\arcsec\ (DECam \texttt{W84}: 0.101\arcsec; CFHT \texttt{T14}: 0.137\arcsec). All 124 objects are accepted by the MPC with zero faults and confirmed in the live MPC WAMO processing queue.
+\end{abstract}
+
+\keywords{Minor planets (1065) --- Astrometry (80) --- Sky surveys (1464) --- Astronomy databases (83)}
+
+\section{Introduction}
+Deep wide-field archival imaging from 4\,m-class facilities such as the Victor~M.\ Blanco 4\,m Telescope Dark Energy Camera (DECam; MPC~\texttt{W84}) and the 3.6\,m Canada--France--Hawaii Telescope MegaPrime (CFHT; MPC~\texttt{T14} and historical~\texttt{568}) contains substantial unmeasured moving-object astrometry at $r \approx 21$--$24$\,mag. Re-measuring native calibrated detector pixels directly against Gaia~DR3 yields sub-0.15\arcsec\ astrometry suitable for archival orbit linkage and multi-opposition precovery.
+
+\section{Pipeline, Astrometric Reduction, and Vetting}
+Our archival pipeline ingests public DECam InstCal and CFHT Elixir/MegaPrime exposures grouped by multi-night cadence campaigns (e.g., NOIRLab programs 2012B-0001, 2014A-0339, 2014A-0415, 2014B-0244, 2015A-0608, 2019A-0308, 2022A-246202, 2025A-110944; CADC CLASSY/OSSOS programs 15AP05, 22BP34, 23AP34, 23BP34). Tracklets are linked across $\ge 3$ nights and fitted via topocentric JPL~DE440s RK4 orbit propagation.
+
+Each candidate passes four strict gates prior to submission:
+\begin{enumerate}
+  \item \textbf{Native-pixel Gaia~DR3 astrometry:} 2D Gaussian PSF centroiding with per-CCD Gaia~DR3 plate solutions validated on 30\% held-out stars; objects are required to satisfy radial $\mathrm{RMS} \le 0.22\arcsec$, maximum single-frame residual $\le 0.45\arcsec$, and minimum $\mathrm{S/N} \ge 3.5$.
+  \item \textbf{Live MPC MPChecker vetting:} Every arc is queried at its mid-epoch (`which=pos`, $r=5\arcmin$, $V \le 25.0$) alongside positive control (228085)~2008~RT$_{29}$ (recovered at $0.0\arcsec$). Five known objects caught by MPChecker were excluded prior to filing.
+  \item \textbf{Live MPC CND vetting:} Every individual observation is checked via the MPC Check Near-Duplicates API ($\Delta t \le 50$\,s, $\Delta \theta \le 8\arcsec$) with a verified positive control; all submitted coordinates returned zero hits.
+  \item \textbf{Schema \& dry-run verification:} ADES~2022 XML batches preserving original FITS \texttt{OBSERVER} credits are validated against MPC \texttt{submit.xsd} via \texttt{xmllint} and accepted by \texttt{submit\_xml\_test} before live submission.
+\end{enumerate}
+
+\section{Results and Official MPC Receipts}
+Between 2026~December~1 and 2026~December~4, 19 ADES~2022 batches comprising 124 minor planets (\texttt{AHT0001}--\texttt{AHT0123} and \texttt{CF15A}; 1,417 observations) were accepted by the MPC with zero fault events and verified 124/124 in the live MPC WAMO processing queue. Short-arc dynamical classifications include 9 Jupiter Trojans, 5 Mars-Crossers, 2 Hilda/outer-belt candidates, and main-belt asteroids (Figure~\ref{fig:mpc}). In accordance with MPEC~2010-U20, original survey PIs are credited as observers on every ADES~2022 record, and formal provisional designations and numbering await MPC orbit linkage.
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig1_mpc_orbits_and_rms.png}
+\caption{Left: Short-arc JPL~DE440s semi-major axis vs.\ eccentricity for 117 MPC-accepted DECam (\texttt{W84}) and CFHT (\texttt{T14}) minor planets. Right: Gaia~DR3 native-pixel radial RMS distribution (combined median 0.112\arcsec; zero MPC submission faults).}
+\label{fig:mpc}
+\end{figure}
+
+\section{Data Availability}
+The complete catalog (\texttt{mpc\_accepted\_minor\_planets.mrt}), all 124 ADES~2022 XML files, official MPC submission IDs, SHA-256 checksums, and WAMO verification snapshots are publicly archived at \url{https://github.com/seankd3/astro-discoveries} and \url{https://seankennethdoherty.com/astronomy}.
+
+\end{document}
