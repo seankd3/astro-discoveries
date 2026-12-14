@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: "If you use these astrometric records, Gold Sample catalogs, or AstroOS methodology, please cite this data release."
+message: "If you use these astrometric records, candidate catalogs, or AstroOS methodology, please cite this data release."
 type: dataset
-title: "AstroOS Official Astronomical Data Release v1.0.0: 124 IAU MPC-Accepted Minor Planets & Independently Vetted Multi-Domain Gold Samples"
-version: "1.0.0"
-date-released: "2026-12-04"
+title: "AstroOS Archival Astronomical Data Release v1.0.1: 124 IAU MPC-Accepted Moving-Object Tracklets & Multi-Domain Candidate Samples"
+version: "1.0.1"
+date-released: "2026-12-13"
 authors:
   - family-names: "Doherty"
     given-names: "Sean Kenneth"
-    email: "SeanDohertyPhotos@gmail.com"
+    email: "seandohertyphotos@gmail.com"
     city: "Austin"
     region: "TX"
     country: "US"
 repository-code: "https://github.com/seankd3/astro-discoveries"
-url: "https://seankennethdoherty.com/astronomy"
+url: "https://seankennethdoherty.com/astronomy/"
 license: CC-BY-4.0
 keywords:
   - astronomy
