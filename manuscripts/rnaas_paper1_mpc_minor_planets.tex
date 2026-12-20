@@ -10,7 +10,7 @@
 \email{seandohertyphotos@gmail.com}
 
 \begin{abstract}
-We report the archival native-pixel astrometric reduction and IAU Minor Planet Center (MPC) ADES~2022 submission of 124 moving-object tracklets (1,417 observations across 19 zero-fault batches) recovered from public NOIRLab DECam (\texttt{W84}; $n=83$) and CADC CFHT MegaPrime (\texttt{T14}/\texttt{568}; $n=41$) exposures. Every detection is tied per-CCD to Gaia DR3 using 30\% held-out validation stars, fitted with a topocentric JPL~DE440s fourth-order Runge--Kutta propagator, and vetted fail-closed against live MPC MPChecker and CND with verified positive controls. Across all 117 multi-night DE440s-fitted arcs ($\ge 3$ nights), the combined median radial astrometric residual is 0.112\arcsec\ (DECam \texttt{W84}: 0.101\arcsec; CFHT \texttt{T14}: 0.137\arcsec). All 124 objects are accepted by the MPC with zero faults and confirmed in the live MPC WAMO processing queue.
+We report the archival native-pixel astrometric reduction and IAU Minor Planet Center (MPC) ADES~2022 submission of 124 moving-object tracklets (1,417 observations across 19 zero-fault batches) recovered from public NOIRLab DECam (\texttt{W84}; $n=83$) and CADC CFHT MegaPrime (\texttt{T14}/\texttt{568}; $n=41$) exposures. Every detection is tied per-CCD to Gaia DR3 using 30\% held-out validation stars, fitted with a topocentric JPL~DE440s fourth-order Runge--Kutta propagator, and vetted fail-closed against live MPC MPChecker and CND with verified positive controls. Across all 117 multi-night DE440s-fitted arcs ($\ge 3$ nights), the combined median radial astrometric residual is 0.112\arcsec\ (DECam \texttt{W84}: 0.101\arcsec; CFHT \texttt{T14}: 0.137\arcsec). The MPC accepted all 124 tracklets for processing with zero faults. As of 2026~December~20, the MPC WAMO service lists 122 awaiting identification, one near-duplicate of measurements already on file (\texttt{AHT0120}), and one deleted (\texttt{CF15A}).
 \end{abstract}
 
 \keywords{Minor planets (1065) --- Astrometry (80) --- Sky surveys (1464) --- Astronomy databases (83)}
@@ -30,16 +30,16 @@ Each candidate passes four strict gates prior to submission:
 \end{enumerate}
 
 \section{Results and Official MPC Receipts}
-Between 2026~December~1 and 2026~December~4, 19 ADES~2022 batches comprising 124 minor planets (\texttt{AHT0001}--\texttt{AHT0123} and \texttt{CF15A}; 1,417 observations) were accepted by the MPC with zero fault events and verified 124/124 in the live MPC WAMO processing queue. Short-arc dynamical classifications include 9 Jupiter Trojans, 5 Mars-Crossers, 2 Hilda/outer-belt candidates, and main-belt asteroids (Figure~\ref{fig:mpc}). In accordance with MPEC~2010-U20, original survey PIs are credited as observers on every ADES~2022 record, and formal provisional designations and numbering await MPC orbit linkage.
+Between 2026~December~1 and 2026~December~4, 19 ADES~2022 batches comprising 124 tracklets (\texttt{AHT0001}--\texttt{AHT0123} and \texttt{CF15A}; 1,417 observations) were accepted by the MPC for processing with zero fault events, and all 124 appeared in the live MPC WAMO processing queue. As of 2026~December~20, 122 tracklets (1,399 observations) await identification. The MPC marked \texttt{AHT0120} (9 observations) as a near-duplicate of measurements already on file and deleted \texttt{CF15A} (9 observations), which was reported under the generic Maunakea code \texttt{568}; the MPC has since deprecated \texttt{568}, and CFHT MegaPrime observations are reported under \texttt{T14}. Short-arc dynamical classifications include 9 Jupiter Trojans, 5 Mars-Crossers, 2 Hilda/outer-belt candidates, and main-belt asteroids (Figure~\ref{fig:mpc}). In accordance with MPEC~2010-U20, original survey PIs are credited as observers on every ADES~2022 record, and formal provisional designations and numbering await MPC orbit linkage.
 
 \begin{figure}[ht!]
 \centering
 \includegraphics[width=0.98\textwidth]{figures/fig1_mpc_orbits_and_rms.png}
-\caption{Left: Short-arc JPL~DE440s semi-major axis vs.\ eccentricity for 117 MPC-accepted DECam (\texttt{W84}) and CFHT (\texttt{T14}) minor planets. Right: Gaia~DR3 native-pixel radial RMS distribution (combined median 0.112\arcsec; zero MPC submission faults).}
+\caption{Left: Short-arc JPL~DE440s semi-major axis vs.\ eccentricity for 117 MPC-submitted DECam (\texttt{W84}) and CFHT (\texttt{T14}) minor planets. Right: Gaia~DR3 native-pixel radial RMS distribution (combined median 0.112\arcsec; zero MPC submission faults).}
 \label{fig:mpc}
 \end{figure}
 
 \section{Data Availability}
-The complete catalog (\texttt{mpc\_accepted\_minor\_planets.mrt}), all 124 ADES~2022 XML files, official MPC submission IDs, SHA-256 checksums, and WAMO verification snapshots are publicly archived at \url{https://github.com/seankd3/astro-discoveries} and \url{https://seankennethdoherty.com/astronomy}.
+The complete catalog (\texttt{mpc\_accepted\_minor\_planets.mrt}), all 124 ADES~2022 XML files, official MPC submission IDs, SHA-256 checksums, and WAMO verification snapshots are publicly archived at \url{https://github.com/seankd3/astro-discoveries} and \url{https://seankennethdoherty.com/astronomy}. A current WAMO status snapshot and the command to recheck it are at \url{https://github.com/seankd3/science-engine/tree/main/audits/mpc-status}.
 
 \end{document}

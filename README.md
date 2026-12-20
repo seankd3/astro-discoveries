@@ -1,4 +1,4 @@
-# AstroOS Archival Astronomical Data Release (`v1.0.1`)
+# AstroOS Archival Astronomical Data Release (`v1.0.2`)
 
 **Author:** Sean Kenneth Doherty (`seandohertyphotos@gmail.com`) · Austin, TX  
 **Web Atlas:** [seankennethdoherty.com/astronomy](https://seankennethdoherty.com/astronomy)  
@@ -12,11 +12,11 @@ This repository archives moving-object astrometry submitted to the IAU Minor Pla
 
 | Metric | Value |
 |---|---|
-| **MPC-Accepted Moving-Object Tracklets** | **124** (`AHT0001`–`AHT0123`, `CF15A`) |
+| **Moving-Object Tracklets Submitted to the MPC** | **124** (`AHT0001`–`AHT0123`, `CF15A`) |
 | **Total Native-Pixel Observations** | **1,417** (1,402 Gaia DR3, 15 Gaia DR2) |
 | **Observatories** | Cerro Tololo DECam (`W84`: 83) · Maunakea CFHT (`T14`: 40, `568`: 1) |
 | **MPC Submission Batches / Faults** | **19 batches · 0 faults** (`accepted: true` on all 19) |
-| **MPC WAMO Status (as of 2026-12-13)** | **123 awaiting identification · 1 near-duplicate (`AHT0120`) · 0 provisional designations yet** |
+| **MPC WAMO Status (as of 2026-12-20)** | **122 awaiting identification · 1 near-duplicate (`AHT0120`) · 1 deleted by the MPC (`CF15A`) · 0 provisional designations yet** |
 | **Combined Median Radial RMS (DE440s)** | **0.112″** (`W84`: 0.101″ · `T14`: 0.137″) |
 | **Indicative Short-Arc Orbit Regimes** | Main belt, outer main belt, Jupiter-crossing, Jupiter Trojan region, and near-Earth (short-arc fits; see web atlas for per-object elements) |
 
@@ -26,6 +26,8 @@ This repository archives moving-object astrometry submitted to the IAU Minor Pla
 - **All 124 ADES 2022 XML Records (verbatim as submitted):** [`mpc/ades_xml/`](mpc/ades_xml/)
 
 > *Per IAU / MPC policy (MPEC 2010-U20), original survey PIs are credited as observers on every ADES 2022 record. Acceptance means the MPC accepted the submitted files for processing with 0 errors; provisional designations and formal numbering are assigned solely by the MPC upon orbit linkage.*
+>
+> *Status changes since filing: the MPC marked `AHT0120` (9 observations) as a near-duplicate of measurements already on file, and deleted `CF15A` (9 observations), which was reported under the generic Maunakea code `568`; the MPC has since deprecated `568`, and CFHT MegaPrime observations are reported under `T14`. The files above stay exactly as submitted. A public status snapshot and the command to recheck it live in the [Science Engine MPC status audit](https://github.com/seankd3/science-engine/tree/main/audits/mpc-status).*
 
 ---
 

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these astrometric records, candidate catalogs, or AstroOS methodology, please cite this data release."
 type: dataset
-title: "AstroOS Archival Astronomical Data Release v1.0.1: 124 IAU MPC-Accepted Moving-Object Tracklets & Multi-Domain Candidate Samples"
-version: "1.0.1"
-date-released: "2026-12-13"
+title: "AstroOS Archival Astronomical Data Release v1.0.2: 124 Moving-Object Tracklets Submitted to the IAU MPC & Multi-Domain Candidate Samples"
+version: "1.0.2"
+date-released: "2026-12-20"
 authors:
   - family-names: "Doherty"
     given-names: "Sean Kenneth"
